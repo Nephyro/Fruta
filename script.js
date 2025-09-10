@@ -1,0 +1,1 @@
+document.querySelector("img").onclick = () => alert ("51 É PINGA")
